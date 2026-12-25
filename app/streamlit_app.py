@@ -283,3 +283,17 @@ def main():
                 st.image(str(fnn_cm), caption="FNN Confusion Matrix", use_column_width=True)
 
     with tab_drivers:
+        st.subheader("Top 15 Fitur Berpengaruh (XGBoost)")
+        xgb_clf, xgb_prep = bundle[0], bundle[1]
+        feature_names = xgb_prep.get_feature_names_out()
+        importances = xgb_clf.feature_importances_
+        top_features = (
+            pd.DataFrame({"Fitur": feature_names, "Importance": importances})
+            .sort_values("Importance", ascending=False)
+            .head(15)
+        )
+        st.bar_chart(top_features.set_index("Fitur"))
+
+
+if __name__ == "__main__":
+    main()
