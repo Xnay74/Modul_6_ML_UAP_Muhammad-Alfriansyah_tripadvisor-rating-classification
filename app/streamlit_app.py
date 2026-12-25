@@ -146,11 +146,11 @@ def main():
         with img_l:
             cm_xgb = ART_DIR / "xgb_confusion_matrix.png"
             if cm_xgb.exists():
-                st.image(str(cm_xgb), caption="XGBoost Confusion Matrix", use_container_width=True)
+                st.image(str(cm_xgb), caption="XGBoost Confusion Matrix", use_column_width=True)
         with img_r:
             cm_fnn = ART_DIR / "fnn_confusion_matrix.png"
             if cm_fnn.exists():
-                st.image(str(cm_fnn), caption="FNN Confusion Matrix", use_container_width=True)
+                st.image(str(cm_fnn), caption="FNN Confusion Matrix", use_column_width=True)
 
     with tab_fi:
         st.subheader("Top 15 Fitur Terpenting (XGBoost)")
