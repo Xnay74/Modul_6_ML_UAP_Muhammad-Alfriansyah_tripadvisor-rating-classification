@@ -1,0 +1,20 @@
+# Byte-compiled / cache
+*.py[codz]
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# PDM & virtual environment
+.pdm-python
+.venv/
+
+# Dataset besar & hasil olahan berat
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.parquet
+data/processed/*.csv
+
+# File OS / editor
+.DS_Store
+Thumbs.db

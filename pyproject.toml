@@ -1,0 +1,15 @@
+[project]
+name = "UAP_ML"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Muhammad Alfriansyah", email = "muhammadrinasyah475@gmail.com"},
+]
+dependencies = ["streamlit==1.37.0", "tensorflow>=2.20.0", "scikit-learn>=1.10.0", "joblib>=1.6.0", "xgboost>=3.5.0", "pandas>=2.3.3", "matplotlib>=3.11.2"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false
